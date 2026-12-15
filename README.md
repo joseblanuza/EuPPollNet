@@ -111,7 +111,7 @@ year = {2025}
 
 ### Indexing
 
-[![GloBI Review by Elton](../../actions/workflows/review.yml/badge.svg)](../../actions/workflows/review.yml) [![GloBI](https://api.globalbioticinteractions.org/interaction.svg?accordingTo=globi:JoseBSL/EuPPollNet&refutes=true&refutes=false)](https://globalbioticinteractions.org/?accordingTo=globi:JoseBSL/EuPPollNet)
+[![GloBI Review by Elton](../../actions/workflows/review.yml/badge.svg)](../../actions/workflows/review.yml) [![GloBI](https://api.globalbioticinteractions.org/interaction.svg?accordingTo=globi:joseblanuza/EuPPollNet&refutes=true&refutes=false)](https://globalbioticinteractions.org/?accordingTo=globi:joseblanuza/EuPPollNet)
 
 EuPPollNet is configured to be indexed by Global Biotic Interactions (GloBI, https://globalbioticinteractions.org).
 
